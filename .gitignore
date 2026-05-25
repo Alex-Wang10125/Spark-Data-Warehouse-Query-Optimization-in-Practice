@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual Environment
+venv/
+.venv/
+agent_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Project Data (large files - regenerate as needed)
+data/warehouse/
+data/tmp/
+data/raw/
+
+# Output reports (generated)
+output/
+
+# Environment
+.env
+.env.local
+
+# Java
+*.class
+*.jar
+
+# Claude
+.claude/
+
+# Git
+*.orig
